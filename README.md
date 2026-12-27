@@ -27,6 +27,10 @@ This repository covers **inference only**. Training code is not included.
 
 ## Method
 
+<p align="center">
+  <img src="assets/architecture.png" alt="Pipeline: a CTA or MRA volume feeds an aneurysm detector and a vessel segmentation model; candidates are filtered, described by anatomical features, classified by a random forest, assembled into a location map and checked by a patch CNN" width="100%">
+</p>
+
 1. **Normalisation**: robust z-score over the foreground, with a separate foreground rule for CT and MR.
 2. **Aneurysm detection**: nnU-Net v2 `3d_fullres`, 3 classes (background / vessel / aneurysm), average of 3 folds.
 3. **Vessel segmentation**: 36 classes, nnU-Net v2 ResEnc-M trained with the Skeleton Recall loss and class
@@ -84,7 +88,7 @@ The submitted settings are fixed in the `Dockerfile` (`TOPANEU_DET_FOLDS=0,1,2`,
 | `topaneu/vendor/Skeleton-Recall/` | Modified nnU-Net fork, needed to load the vessel model |
 | `topaneu/dataset/`, `topaneu/nnunet/`, `topaneu/experiments/` | Label names and vessel post-processing parameters |
 | `model/` | Network weights, created by `download_weights.sh` |
-| `assets/` | Award certificate |
+| `assets/` | Architecture figure and award certificate |
 | `WEIGHTS.md`, `weights.md5` | Description and checksums of the weights |
 
 Folder names such as `sblee` and `Dataset722_TopAneuPjh3cls417` are internal names that the code and the

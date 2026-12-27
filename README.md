@@ -1,10 +1,13 @@
-# TopAneu-2026-Team-AIMHI-3rd
+# TopAneu-2026-Task2-Team-AIMHI-3rd
 
 Inference code and model weights of **Team AIMHI**, 3rd place in **Task 2** (multiclass aneurysm location
 segmentation) of the [TopAneu-26 challenge](https://topaneu-26.grand-challenge.org/).
 
 Given one head CTA or MRA volume, the container writes a mask in which every detected intracranial aneurysm
 carries one of 52 anatomical location labels.
+
+**Looking for Task 1 (aneurysm location classification)?** See
+[TopAneu-2026-Task1-Team-AIMHI-3rd](https://github.com/hwm31/TopAneu-2026-Task1-Team-AIMHI-3rd).
 
 ## Award
 
@@ -48,8 +51,8 @@ Requirements: Linux, Docker with the NVIDIA container toolkit, and a GPU. The we
 and the image about 9 GB. CPU also works but is much slower.
 
 ```bash
-git clone https://github.com/hwm31/TopAneu-2026-Team-AIMHI-3rd.git
-cd TopAneu-2026-Team-AIMHI-3rd
+git clone https://github.com/hwm31/TopAneu-2026-Task2-Team-AIMHI-3rd.git
+cd TopAneu-2026-Task2-Team-AIMHI-3rd
 ./download_weights.sh                # 1.63 GB from the v1.0 release, checksums verified
 docker build --platform linux/amd64 -t topaneu-26-task2-aimhi .
 docker run --rm --gpus all --network none \

@@ -6,6 +6,17 @@ segmentation) of the [TopAneu-26 challenge](https://topaneu-26.grand-challenge.o
 Given one head CTA or MRA volume, the container writes a mask in which every detected intracranial aneurysm
 carries one of 52 anatomical location labels.
 
+## Award
+
+Team AIMHI received **third place in Task 2, Vessel-Specific Segmentation**, of the MICCAI 2026 TopAneu challenge
+(Strasbourg, 27 September 2026).
+
+<p align="center">
+  <img src="assets/certificate.jpg" alt="MICCAI 2026 TopAneu certificate, third place, Task 2 Vessel-Specific Segmentation, team AIMHI" width="640">
+</p>
+
+## Results
+
 Hidden-test leaderboard result of this configuration:
 
 | Dice | VolSim | HD95 | Precision | Recall | F1 | MCC |
@@ -73,6 +84,7 @@ The submitted settings are fixed in the `Dockerfile` (`TOPANEU_DET_FOLDS=0,1,2`,
 | `topaneu/vendor/Skeleton-Recall/` | Modified nnU-Net fork, needed to load the vessel model |
 | `topaneu/dataset/`, `topaneu/nnunet/`, `topaneu/experiments/` | Label names and vessel post-processing parameters |
 | `model/` | Network weights, created by `download_weights.sh` |
+| `assets/` | Award certificate |
 | `WEIGHTS.md`, `weights.md5` | Description and checksums of the weights |
 
 Folder names such as `sblee` and `Dataset722_TopAneuPjh3cls417` are internal names that the code and the

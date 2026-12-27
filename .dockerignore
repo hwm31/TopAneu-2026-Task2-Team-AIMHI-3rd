@@ -1,0 +1,4 @@
+.git
+*.tar
+test
+**/__pycache__

@@ -1,0 +1,7 @@
+# model weights: downloaded by download_weights.sh, never committed
+/model/
+/topaneu/code/sblee/nnunet/analysis/final_rf_seed3.pkl
+/*.tar
+__pycache__/
+*.pyc
+/test/
